@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm an Aspiring Data Analyst! 👋
 
-<!--
-**tejaltake39/tejaltake39** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
+I am an MSc Statistics student passionate about Data Analytics, Statistical Analysis, and Data-Driven Decision Making.
 
-Here are some ideas to get you started:
+I enjoy working with data, exploring patterns, performing statistical analysis, and developing insights that help solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+- **Programming:** Python, R, SQL
+- **Python Libraries:** NumPy, Pandas
+- **Statistics:** Probability, Hypothesis Testing, Regression Analysis, ANOVA, Multivariate Analysis
+- **Data Analysis:** Data Cleaning, Exploratory Data Analysis (EDA), Data Interpretation
+- **Tools:** GitHub, Jira, Minitab
+
+### Projects
+- Genetic Diversity Analysis in Morphological Traits using Statistical and Multivariate tecniques
+- Domestic Immigration Analysis Using Statistical modelling 
+- Online Bookstore Sales & Customer Analysis
+- Telcom Customer Churn Analysis & Retention Insight
+- HR Analytics & Employee Attrition Dashboard
+
+### Career Objective
+Looking for opportunities in Data Analytics and Statistics where I can apply my analytical skills, statistical knowledge, and programming abilities to solve real-world business problems.
+
