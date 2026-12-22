@@ -7,7 +7,7 @@ I enjoy working with data, exploring patterns, performing statistical analysis, 
 
 ### Technical Skills
 - **Programming:** Python, R, SQL
-- **Python Libraries:** NumPy, Pandas
+- **Python Libraries:** NumPy, Pandas, matplotlib, seaborn
 - **Statistics:** Probability, Hypothesis Testing, Regression Analysis, ANOVA, Multivariate Analysis
 - **Data Analysis:** Data Cleaning, Exploratory Data Analysis (EDA), Data Interpretation
 - **Tools:** GitHub, Jira, Minitab
